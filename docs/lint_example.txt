@@ -1,0 +1,25 @@
+$ python3 -m render_kit.lint demo/broken.qgz --crs EPSG:32113 --scales 3000 20000 350000
+lint: broken.qgz (9 layers)
+
+[ERROR] R1: 1 finding(s)
+  - Parcels: layer failed to load (datasource missing or unreadable)
+
+[ERROR] R2: 1 finding(s)
+  - (project): map theme 'Base map' names missing layer id Old_survey_layer_deleted
+
+[ERROR] R4: 1 finding(s)
+  - Roads: renderer rule: Incomplete expression. You might not have finished the full expression., expecting COMMA or ')' | "highway" IN ('motorway','motorway_link','trunk','trunk_link
+
+[ERROR] R5: 1 finding(s)
+  - Buildings: data lies outside the area of use of EPSG:4326 (lon 499457.57..548705.85, lat 448064.16..554883.89)
+
+[WARN] R6: 1 finding(s)
+  - Roads: unknown field(s) ['nmae'] in label
+
+[WARN] R7: 1 finding(s)
+  - Parcels: absolute datasource path, not portable: /home/someone/Desktop/old_copy/santa_fe.gpkg
+
+[WARN] R8: 1 finding(s)
+  - Streams: label shows only between 1:500 and 1:1,000, none of the review scales ['1:3,000', '1:20,000', '1:350,000']
+
+summary: 4 error(s), 3 warning(s), 0 info

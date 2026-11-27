@@ -1,0 +1,11 @@
+{
+  "project": "santa_fe.qgz",
+  "size": [1200, 900],
+  "tolerance": 0.005,
+  "views": [
+    {"name": "plaza", "theme": "Streets and parcels", "center": [528000, 519500], "radius": 350},
+    {"name": "city", "theme": "Base map", "center": [526500, 518500], "radius": 2500},
+    {"name": "county", "theme": "Region", "extent_layer": "County line"}
+  ],
+  "smoke": {"skip": [], "scale": {}}
+}

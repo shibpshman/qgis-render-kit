@@ -1,0 +1,36 @@
+{
+  "project": "santa_fe.qgz",
+  "source": "Roads, buildings, water and parks (c) OpenStreetMap contributors, ODbL, extract of 1 January 2026. Places and county line: U.S. Census Bureau, 2024. Parcels: Santa Fe County GIS, outlines only.",
+  "figures": [
+    {
+      "id": "downtown",
+      "title": "Downtown Santa Fe",
+      "theme": "Streets and parcels",
+      "center": [528257, 519832],
+      "width": 1800,
+      "subtitle": "{n_buildings:,} buildings on {n_parcels:,} parcels in a frame {width_km} km wide, centered on the Plaza.",
+      "asserts": {"n_buildings": [500, null], "n_parcels": [500, null]},
+      "legend": ["Roads", "Railroad", "Buildings", "Parcels", "Streams", "Water", "Parks and forest"]
+    },
+    {
+      "id": "city",
+      "title": "Santa Fe and its edge",
+      "theme": "Base map",
+      "center": [526000, 518000],
+      "width": 8000,
+      "subtitle": "{n_buildings:,} buildings and {n_roads:,} road segments; the pink tint is the city limit and the Census-designated places around it.",
+      "asserts": {"n_buildings": [5000, null], "n_places": [2, null]},
+      "legend": ["Roads", "Railroad", "Buildings", "Streams", "Water", "Parks and forest", "Places"]
+    },
+    {
+      "id": "county",
+      "title": "Santa Fe County, New Mexico",
+      "theme": "Region",
+      "extent_layer": "County line",
+      "aspect": 1.35,
+      "subtitle": "{n_places} Census places, from Chimayo in the north to Edgewood in the south.",
+      "asserts": {"n_places": [40, 70]},
+      "legend": ["County line", "Roads", "Railroad", "Streams", "Water", "Parks and forest", "Places"]
+    }
+  ]
+}
